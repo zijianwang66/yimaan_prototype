@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=430, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>一码安 · 责任码 Duty</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="mobile-duty-page">
+
+<div class="mobile-duty-shell">
+
+    <!-- 顶部 -->
+    <header class="mobile-duty-topbar">
+        <a href="duty.html" class="mobile-back" aria-label="返回">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </a>
+        <div class="mobile-topbar-title">
+            <h1>一码安 · 责任码</h1>
+            <p id="mobileRoleLevel">公司级正职</p>
+        </div>
+        <div class="mobile-topbar-spacer"></div>
+    </header>
+
+    <!-- 主体 -->
+    <main class="mobile-duty-content">
+
+        <!-- 1. 身份卡 -->
+        <section class="mobile-identity-card" id="identityCard"></section>
+
+        <!-- 2. 统计卡 -->
+        <section class="mobile-duty-stats" id="dutyStats"></section>
+
+        <!-- 3. 今日任务提醒 -->
+        <section class="mobile-today-tasks">
+            <div class="mobile-section-title">
+                <span class="mobile-section-icon mobile-section-icon--bell"></span>
+                今日任务提醒
+                <span class="mobile-section-count" id="todayTaskCount"></span>
+            </div>
+            <div id="todayTaskList"></div>
+        </section>
+
+        <!-- 4. 责任类别 Tab -->
+        <section class="mobile-duty-tabs" id="dutyTabs"></section>
+
+        <!-- 5. 责任内容 -->
+        <section class="mobile-duty-section" id="dutyCategoryContent"></section>
+
+        <!-- 6. 历史履职记录 -->
+        <section class="mobile-duty-history">
+            <div class="mobile-section-title">
+                <span class="mobile-section-icon mobile-section-icon--history"></span>
+                历史履职记录
+            </div>
+            <div id="dutyHistory"></div>
+        </section>
+
+        <!-- 底部预留 -->
+        <div class="mobile-duty-footer">
+            <p>一码安 · 责任码 Duty 页面</p>
+            <p class="mobile-duty-footer-sub">数据来源于《岗位责任清单》· 仅供原型演示</p>
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/duty-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
